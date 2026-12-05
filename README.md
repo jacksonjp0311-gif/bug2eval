@@ -244,6 +244,14 @@ Exit codes:
 | `3` | tool/input/system error |
 | `130` | interrupted |
 
+## Offline exact-match reliability
+
+The [standalone reliability receipt](docs/EXACT_MATCH_RELIABILITY.md) measures observed correctness and exact-match repeatability separately for recorded benign answers. Histogram bookkeeping avoids all-pairs enumeration; optional statistical bounds require independent, identically sampled observations on one fixed task. It does not execute an agent or model and does not automatically qualify a system.
+
+```bash
+python tools/exact_match_reliability.py --self-test
+```
+
 ## The quality rule
 
 A Bug2Eval case is not considered valid because somebody says the bug is fixed. It is valid only when the same verifier distinguishes the snapshots:
