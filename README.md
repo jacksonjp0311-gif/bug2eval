@@ -125,6 +125,21 @@ The agent also receives `BUG2EVAL_WORKSPACE`, `BUG2EVAL_TASK_FILE`, `BUG2EVAL_PR
 
 No adapter? No problem. A wrapper script is enough.
 
+## Curate a dataset from recorded runs
+
+`bug2eval-curate` ingests authorized, completed functional regression records from your
+repositories and evaluation archives (without executing anything), preserves the originals,
+and publishes a versioned, deduplicated JSONL/CSV dataset with an evidence report. It reports
+correctness and exact-match reliability separately.
+
+```bash
+bug2eval-curate collect  --store curation --source path/to/eval-archive
+bug2eval-curate validate --store curation --dataset-version 2026.12.05
+bug2eval-curate publish  --store curation --dataset-version 2026.12.05 --out published/2026.12.05
+```
+
+See [docs/CURATOR.md](docs/CURATOR.md).
+
 ## One-file sharing
 
 ```bash

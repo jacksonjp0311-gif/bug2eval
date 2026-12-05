@@ -1,0 +1,6 @@
+{
+  "note": "Owner authorization for records that carry no authorized flag; listed by raw sha256 so originals stay unmodified.",
+  "authorized_raw_sha256": [
+    "c6adbdaea4e01ebcd27407e6a49b1e552718cdc461a96aae91d6a3f3bf346604"
+  ]
+}

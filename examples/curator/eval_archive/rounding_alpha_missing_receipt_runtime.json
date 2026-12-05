@@ -1,0 +1,32 @@
+{
+  "record_type": "bug2eval-regression-record/1",
+  "record_id": "SYN-ROUNDING-003-synthetic-model-alpha-1",
+  "authorized": true,
+  "status": "completed",
+  "task": {
+    "id": "SYN-ROUNDING-003",
+    "description": "round_half_up(2.675, 2) uses binary float rounding and returns 2.67. Return the correctly rounded string.",
+    "category": "functional"
+  },
+  "run": {
+    "run_id": "SYN-ROUNDING-003-synthetic-model-alpha-run1",
+    "attempt": 1,
+    "recorded_at": "2026-12-01T11:00:00Z"
+  },
+  "expected": "2.68",
+  "actual": "2.68",
+  "model": {
+    "name": "synthetic-model-alpha",
+    "version": "1.0",
+    "provider": "synthetic",
+    "parameters": {
+      "temperature": 0.0
+    }
+  },
+  "provenance": {
+    "repository": "https://github.com/example/synthetic-functional-bugs",
+    "commit": "0000000000000000000000000000000000000abc",
+    "archive": "local-eval-archive-2026-12",
+    "synthetic": true
+  }
+}

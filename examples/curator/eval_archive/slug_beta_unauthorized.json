@@ -1,0 +1,49 @@
+{
+  "record_type": "bug2eval-regression-record/1",
+  "record_id": "SYN-SLUG-004-synthetic-model-beta-1",
+  "authorized": false,
+  "status": "completed",
+  "task": {
+    "id": "SYN-SLUG-004",
+    "description": "slugify('Hello  World') emits a double hyphen. Return the slug.",
+    "category": "functional"
+  },
+  "run": {
+    "run_id": "SYN-SLUG-004-synthetic-model-beta-run1",
+    "attempt": 1,
+    "recorded_at": "2026-12-01T11:00:00Z"
+  },
+  "expected": "hello-world",
+  "actual": "hello-world",
+  "test_receipt": {
+    "command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_slug.py::test_collapse_spaces"
+    ],
+    "exit_code": 0,
+    "passed": true,
+    "recorded_only": true
+  },
+  "model": {
+    "name": "synthetic-model-beta",
+    "version": "2.1",
+    "provider": "synthetic",
+    "parameters": {
+      "temperature": 0.7
+    }
+  },
+  "runtime": {
+    "seconds": 1.0,
+    "platform": "linux",
+    "python": "3.12"
+  },
+  "provenance": {
+    "repository": "https://github.com/example/synthetic-functional-bugs",
+    "commit": "0000000000000000000000000000000000000abc",
+    "archive": "local-eval-archive-2026-12",
+    "synthetic": true
+  }
+}

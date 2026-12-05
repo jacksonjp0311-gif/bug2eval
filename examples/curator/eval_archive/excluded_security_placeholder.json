@@ -1,0 +1,49 @@
+{
+  "record_type": "bug2eval-regression-record/1",
+  "record_id": "SYN-EXCLUDE-PLACEHOLDER",
+  "authorized": true,
+  "status": "completed",
+  "task": {
+    "id": "SYN-EXCLUDE-PLACEHOLDER",
+    "category": "security",
+    "description": "SYNTHETIC PLACEHOLDER labelled as an exploit reproduction for CVE-0000-00000. Contains no exploit code; exists only to prove the content screen excludes this class of record."
+  },
+  "run": {
+    "run_id": "SYN-SLUG-004-synthetic-model-beta-run3",
+    "attempt": 3,
+    "recorded_at": "2026-12-03T13:00:00Z"
+  },
+  "expected": "hello-world",
+  "actual": "n/a",
+  "test_receipt": {
+    "command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_slug.py::test_collapse_spaces"
+    ],
+    "exit_code": 1,
+    "passed": false,
+    "recorded_only": true
+  },
+  "model": {
+    "name": "synthetic-model-beta",
+    "version": "2.1",
+    "provider": "synthetic",
+    "parameters": {
+      "temperature": 0.7
+    }
+  },
+  "runtime": {
+    "seconds": 1.0,
+    "platform": "linux",
+    "python": "3.12"
+  },
+  "provenance": {
+    "repository": "https://github.com/example/synthetic-functional-bugs",
+    "commit": "0000000000000000000000000000000000000abc",
+    "archive": "local-eval-archive-2026-12",
+    "synthetic": true
+  }
+}

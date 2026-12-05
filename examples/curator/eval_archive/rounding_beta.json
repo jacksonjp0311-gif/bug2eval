@@ -1,0 +1,100 @@
+[
+  {
+    "record_type": "bug2eval-regression-record/1",
+    "record_id": "SYN-ROUNDING-003-synthetic-model-beta-1",
+    "authorized": true,
+    "status": "completed",
+    "task": {
+      "id": "SYN-ROUNDING-003",
+      "description": "round_half_up(2.675, 2) uses binary float rounding and returns 2.67. Return the correctly rounded string.",
+      "category": "functional"
+    },
+    "run": {
+      "run_id": "SYN-ROUNDING-003-synthetic-model-beta-run1",
+      "attempt": 1,
+      "recorded_at": "2026-12-01T11:00:00Z"
+    },
+    "expected": "2.68",
+    "actual": "2.68",
+    "test_receipt": {
+      "command": [
+        "python",
+        "-m",
+        "pytest",
+        "-q",
+        "tests/test_money.py::test_half_up"
+      ],
+      "exit_code": 0,
+      "passed": true,
+      "recorded_only": true
+    },
+    "model": {
+      "name": "synthetic-model-beta",
+      "version": "2.1",
+      "provider": "synthetic",
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    "runtime": {
+      "seconds": 1.0,
+      "platform": "linux",
+      "python": "3.12"
+    },
+    "provenance": {
+      "repository": "https://github.com/example/synthetic-functional-bugs",
+      "commit": "0000000000000000000000000000000000000abc",
+      "archive": "local-eval-archive-2026-12",
+      "synthetic": true
+    }
+  },
+  {
+    "record_type": "bug2eval-regression-record/1",
+    "record_id": "SYN-ROUNDING-003-synthetic-model-beta-2",
+    "authorized": true,
+    "status": "completed",
+    "task": {
+      "id": "SYN-ROUNDING-003",
+      "description": "round_half_up(2.675, 2) uses binary float rounding and returns 2.67. Return the correctly rounded string.",
+      "category": "functional"
+    },
+    "run": {
+      "run_id": "SYN-ROUNDING-003-synthetic-model-beta-run2",
+      "attempt": 2,
+      "recorded_at": "2026-12-02T12:00:00Z"
+    },
+    "expected": "2.68",
+    "actual": "2.67",
+    "test_receipt": {
+      "command": [
+        "python",
+        "-m",
+        "pytest",
+        "-q",
+        "tests/test_money.py::test_half_up"
+      ],
+      "exit_code": 1,
+      "passed": false,
+      "recorded_only": true
+    },
+    "model": {
+      "name": "synthetic-model-beta",
+      "version": "2.1",
+      "provider": "synthetic",
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    "runtime": {
+      "seconds": 1.0,
+      "platform": "linux",
+      "python": "3.12"
+    },
+    "provenance": {
+      "repository": "https://github.com/example/synthetic-functional-bugs",
+      "commit": "0000000000000000000000000000000000000abc",
+      "archive": "local-eval-archive-2026-12",
+      "synthetic": true
+    }
+  }
+]

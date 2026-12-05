@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Add `bug2eval-curate`, a data curator with separate collect / validate / publish stages: read-only
+  ingest into an immutable content-addressed raw store with Git provenance, authorization and
+  completion gates, a security content screen, a versioned normalized schema, missing-evidence flags,
+  content-hash dedupe, correctness and exact-match reliability reported separately, and JSONL, CSV
+  and Markdown evidence report exports. Ships synthetic benign examples and tests.
+
 ## 0.1.3 — 2026-09-29
 
 - Fingerprint verifier files before agent execution; fail runs that modify, delete, or replace protected paths. Skip tampered verifiers.
